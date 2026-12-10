@@ -1,884 +1,5 @@
 [
  {
-  "at": "2026-09-09T22:49:48+09:00",
-  "source": "GitHub Actions自動収集(97件)",
-  "entries": [
-   {
-    "rank": 1,
-    "code": "285A",
-    "name": "キオクシアホールディングス(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 57000.0
-   },
-   {
-    "rank": 2,
-    "code": "9984",
-    "name": "ソフトバンクグループ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 6810.0
-   },
-   {
-    "rank": 3,
-    "code": "593A",
-    "name": "(株)ティアフォー",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 2275.0
-   },
-   {
-    "rank": 4,
-    "code": "6203",
-    "name": "豊和工業(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 2140.0
-   },
-   {
-    "rank": 5,
-    "code": "5016",
-    "name": "ＪＸ金属(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 3909.0
-   },
-   {
-    "rank": 6,
-    "code": "485A",
-    "name": "(株)パワーエックス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 2143.0
-   },
-   {
-    "rank": 7,
-    "code": "7974",
-    "name": "任天堂(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 8401.0
-   },
-   {
-    "rank": 8,
-    "code": "3350",
-    "name": "(株)メタプラネット",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 251.0
-   },
-   {
-    "rank": 9,
-    "code": "5803",
-    "name": "(株)フジクラ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 5493.0
-   },
-   {
-    "rank": 10,
-    "code": "278A",
-    "name": "Ｔｅｒｒａ　Ｄｒｏｎｅ(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 18800.0
-   },
-   {
-    "rank": 11,
-    "code": "4588",
-    "name": "オンコリスバイオファーマ(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 5630.0
-   },
-   {
-    "rank": 12,
-    "code": "5801",
-    "name": "古河電気工業(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 4129.0
-   },
-   {
-    "rank": 13,
-    "code": "3103",
-    "name": "ユニチカ(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 1456.0
-   },
-   {
-    "rank": 14,
-    "code": "8306",
-    "name": "(株)三菱ＵＦＪフィナンシャル・グループ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 3601.0
-   },
-   {
-    "rank": 15,
-    "code": "8136",
-    "name": "(株)サンリオ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 1192.5
-   },
-   {
-    "rank": 16,
-    "code": "6740",
-    "name": "(株)ジャパンディスプレイ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 46.0
-   },
-   {
-    "rank": 17,
-    "code": "3656",
-    "name": "ＫＬａｂ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 179.0
-   },
-   {
-    "rank": 18,
-    "code": "2330",
-    "name": "(株)フォーサイド",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 123.0
-   },
-   {
-    "rank": 19,
-    "code": "6976",
-    "name": "太陽誘電(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 8972.0
-   },
-   {
-    "rank": 20,
-    "code": "4598",
-    "name": "Ｄｅｌｔａ－Ｆｌｙ　Ｐｈａｒｍａ(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 125.0
-   },
-   {
-    "rank": 21,
-    "code": "336A",
-    "name": "ダイナミックマッププラットフォーム(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1398.0
-   },
-   {
-    "rank": 22,
-    "code": "3905",
-    "name": "データセクション(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1532.0
-   },
-   {
-    "rank": 23,
-    "code": "4440",
-    "name": "(株)ヴィッツ",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 2070.0
-   },
-   {
-    "rank": 24,
-    "code": "5253",
-    "name": "カバー(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1601.0
-   },
-   {
-    "rank": 25,
-    "code": "3687",
-    "name": "(株)フィックスターズ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2244.0
-   },
-   {
-    "rank": 26,
-    "code": "7936",
-    "name": "(株)アシックス",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 4100.0
-   },
-   {
-    "rank": 27,
-    "code": "6613",
-    "name": "(株)ＱＤレーザ",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1917.0
-   },
-   {
-    "rank": 28,
-    "code": "4052",
-    "name": "フィーチャ(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1040.0
-   },
-   {
-    "rank": 29,
-    "code": "6330",
-    "name": "東洋エンジニアリング(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2891.0
-   },
-   {
-    "rank": 30,
-    "code": "6857",
-    "name": "(株)アドバンテスト",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 32840.0
-   },
-   {
-    "rank": 31,
-    "code": "1570",
-    "name": "(NEXT FUNDS)日経平均レバレッジ上場投信",
-    "market": "etf",
-    "mcap": null,
-    "chg": null,
-    "price": 66970.0
-   },
-   {
-    "rank": 32,
-    "code": "7013",
-    "name": "(株)ＩＨＩ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2800.5
-   },
-   {
-    "rank": 33,
-    "code": "6981",
-    "name": "(株)村田製作所",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 7128.0
-   },
-   {
-    "rank": 34,
-    "code": "9501",
-    "name": "東京電力ホールディングス(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 575.1
-   },
-   {
-    "rank": 35,
-    "code": "4062",
-    "name": "イビデン(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 21420.0
-   },
-   {
-    "rank": 36,
-    "code": "4755",
-    "name": "楽天グループ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 718.0
-   },
-   {
-    "rank": 37,
-    "code": "6920",
-    "name": "レーザーテック(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 35280.0
-   },
-   {
-    "rank": 38,
-    "code": "7011",
-    "name": "三菱重工業(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 3813.0
-   },
-   {
-    "rank": 39,
-    "code": "1783",
-    "name": "(株)ｆａｎｔａｓｉｓｔａ",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 72.0
-   },
-   {
-    "rank": 40,
-    "code": "2321",
-    "name": "(株)ソフトフロントホールディングス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 189.0
-   },
-   {
-    "rank": 41,
-    "code": "4667",
-    "name": "アイサンテクノロジー(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 3625.0
-   },
-   {
-    "rank": 42,
-    "code": "6525",
-    "name": "(株)ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 8675.0
-   },
-   {
-    "rank": 43,
-    "code": "7012",
-    "name": "川崎重工業(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2418.0
-   },
-   {
-    "rank": 44,
-    "code": "4392",
-    "name": "ＦＩＧ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 1000.0
-   },
-   {
-    "rank": 45,
-    "code": "7201",
-    "name": "日産自動車(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 307.3
-   },
-   {
-    "rank": 46,
-    "code": "3653",
-    "name": "(株)モルフォ",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1387.0
-   },
-   {
-    "rank": 47,
-    "code": "2160",
-    "name": "(株)ジーエヌアイグループ",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 2916.0
-   },
-   {
-    "rank": 48,
-    "code": "5721",
-    "name": "エスクリプトエナジー(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 53.0
-   },
-   {
-    "rank": 49,
-    "code": "4506",
-    "name": "住友ファーマ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 1545.0
-   },
-   {
-    "rank": 50,
-    "code": "4596",
-    "name": "窪田製薬ホールディングス(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 65.0
-   },
-   {
-    "rank": 51,
-    "code": "5802",
-    "name": "住友電気工業(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2189.5
-   },
-   {
-    "rank": 52,
-    "code": "4594",
-    "name": "ブライトパス・バイオ(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 59.0
-   },
-   {
-    "rank": 53,
-    "code": "9432",
-    "name": "ＮＴＴ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 172.2
-   },
-   {
-    "rank": 54,
-    "code": "6526",
-    "name": "(株)ソシオネクスト",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 1867.0
-   },
-   {
-    "rank": 55,
-    "code": "7203",
-    "name": "トヨタ自動車(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2971.0
-   },
-   {
-    "rank": 56,
-    "code": "5032",
-    "name": "ＡＮＹＣＯＬＯＲ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2855.0
-   },
-   {
-    "rank": 57,
-    "code": "4575",
-    "name": "(株)キャンバス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 768.0
-   },
-   {
-    "rank": 58,
-    "code": "4599",
-    "name": "(株)ステムリム",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 319.0
-   },
-   {
-    "rank": 59,
-    "code": "8316",
-    "name": "(株)三井住友フィナンシャルグループ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 6801.0
-   },
-   {
-    "rank": 60,
-    "code": "7777",
-    "name": "(株)スリー・ディー・マトリックス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 350.0
-   },
-   {
-    "rank": 61,
-    "code": "8411",
-    "name": "(株)みずほフィナンシャルグループ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 8476.0
-   },
-   {
-    "rank": 62,
-    "code": "6758",
-    "name": "ソニーグループ(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 3625.0
-   },
-   {
-    "rank": 63,
-    "code": "1357",
-    "name": "(NEXT FUNDS) 日経ダブルインバース上場投信",
-    "market": "etf",
-    "mcap": null,
-    "chg": null,
-    "price": 2822.0
-   },
-   {
-    "rank": 64,
-    "code": "5713",
-    "name": "住友金属鉱山(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 10370.0
-   },
-   {
-    "rank": 65,
-    "code": "4395",
-    "name": "(株)アクリート",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 613.0
-   },
-   {
-    "rank": 66,
-    "code": "6085",
-    "name": "アーキテクツ・スタジオ・ジャパン(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 168.0
-   },
-   {
-    "rank": 67,
-    "code": "3825",
-    "name": "(株)リミックスポイント",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 233.0
-   },
-   {
-    "rank": 68,
-    "code": "603A",
-    "name": "(株)アイ・グリッド・ソリューションズ",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1033.0
-   },
-   {
-    "rank": 69,
-    "code": "186A",
-    "name": "(株)アストロスケールホールディングス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1055.0
-   },
-   {
-    "rank": 70,
-    "code": "581A",
-    "name": "ＧＯ(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 3430.0
-   },
-   {
-    "rank": 71,
-    "code": "8267",
-    "name": "イオン(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 1383.5
-   },
-   {
-    "rank": 72,
-    "code": "8995",
-    "name": "(株)誠建設工業",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 2048.0
-   },
-   {
-    "rank": 73,
-    "code": "4889",
-    "name": "(株)レナサイエンス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1205.0
-   },
-   {
-    "rank": 74,
-    "code": "6966",
-    "name": "(株)三井ハイテック",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 899.0
-   },
-   {
-    "rank": 75,
-    "code": "8746",
-    "name": "ｕｎｂａｎｋｅｄ(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 138.0
-   },
-   {
-    "rank": 76,
-    "code": "3664",
-    "name": "(株)ＷＩＺＥ",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 25.0
-   },
-   {
-    "rank": 77,
-    "code": "4385",
-    "name": "(株)メルカリ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 3967.0
-   },
-   {
-    "rank": 78,
-    "code": "607A",
-    "name": "(株)エブリー",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 251.0
-   },
-   {
-    "rank": 79,
-    "code": "8766",
-    "name": "東京海上ホールディングス(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 7701.0
-   },
-   {
-    "rank": 80,
-    "code": "6993",
-    "name": "大黒屋ホールディングス(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 85.0
-   },
-   {
-    "rank": 81,
-    "code": "6232",
-    "name": "(株)ＡＣＳＬ",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 1316.0
-   },
-   {
-    "rank": 82,
-    "code": "8035",
-    "name": "東京エレクトロン(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 53700.0
-   },
-   {
-    "rank": 83,
-    "code": "2695",
-    "name": "くら寿司(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 1716.0
-   },
-   {
-    "rank": 84,
-    "code": "7746",
-    "name": "岡本硝子(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 827.0
-   },
-   {
-    "rank": 85,
-    "code": "4583",
-    "name": "(株)カイオム・バイオサイエンス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 90.0
-   },
-   {
-    "rank": 86,
-    "code": "7532",
-    "name": "(株)パン・パシフィック・インターナショナルホールディングス",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 755.6
-   },
-   {
-    "rank": 87,
-    "code": "4593",
-    "name": "(株)ヘリオス",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 278.0
-   },
-   {
-    "rank": 88,
-    "code": "4563",
-    "name": "アンジェス(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 38.0
-   },
-   {
-    "rank": 89,
-    "code": "8105",
-    "name": "Ｂｉｔｃｏｉｎ　Ｊａｐａｎ(株)",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 78.0
-   },
-   {
-    "rank": 90,
-    "code": "2914",
-    "name": "ＪＴ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 6610.0
-   },
-   {
-    "rank": 91,
-    "code": "6701",
-    "name": "ＮＥＣ",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 4503.0
-   },
-   {
-    "rank": 92,
-    "code": "4592",
-    "name": "サンバイオ(株)",
-    "market": "growth",
-    "mcap": null,
-    "chg": null,
-    "price": 934.0
-   },
-   {
-    "rank": 93,
-    "code": "4499",
-    "name": "(株)Ｓｐｅｅｅ",
-    "market": "standard",
-    "mcap": null,
-    "chg": null,
-    "price": 2332.0
-   },
-   {
-    "rank": 94,
-    "code": "166A",
-    "name": "(株)タスキホールディングス",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 1071.0
-   },
-   {
-    "rank": 95,
-    "code": "6779",
-    "name": "日本電波工業(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 2737.0
-   },
-   {
-    "rank": 96,
-    "code": "1540",
-    "name": "純金上場信託(現物国内保管型)",
-    "market": "etf",
-    "mcap": null,
-    "chg": null,
-    "price": 20200.0
-   },
-   {
-    "rank": 97,
-    "code": "4519",
-    "name": "中外製薬(株)",
-    "market": "prime",
-    "mcap": null,
-    "chg": null,
-    "price": 6476.0
-   }
-  ]
- },
- {
   "at": "2026-09-10T22:44:56+09:00",
   "source": "GitHub Actions自動収集(96件)",
   "entries": [
@@ -49082,6 +48203,876 @@
     "mcap": null,
     "chg": null,
     "price": 36.0
+   }
+  ]
+ },
+ {
+  "at": "2026-12-10T09:17:25+09:00",
+  "source": "GitHub Actions自動収集(96件)",
+  "entries": [
+   {
+    "rank": 1,
+    "code": "285A",
+    "name": "キオクシアホールディングス(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 10050.0
+   },
+   {
+    "rank": 2,
+    "code": "4582",
+    "name": "シンバイオ製薬(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 99.0
+   },
+   {
+    "rank": 3,
+    "code": "2160",
+    "name": "(株)ジーエヌアイグループ",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 2342.0
+   },
+   {
+    "rank": 4,
+    "code": "9984",
+    "name": "ソフトバンクグループ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 3563.0
+   },
+   {
+    "rank": 5,
+    "code": "3858",
+    "name": "(株)ユビキタスＡＩ",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 803.0
+   },
+   {
+    "rank": 6,
+    "code": "5803",
+    "name": "(株)フジクラ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 2447.5
+   },
+   {
+    "rank": 7,
+    "code": "3350",
+    "name": "(株)メタプラネット",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 148.0
+   },
+   {
+    "rank": 8,
+    "code": "7974",
+    "name": "任天堂(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 8858.0
+   },
+   {
+    "rank": 9,
+    "code": "5016",
+    "name": "ＪＸ金属(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 2035.0
+   },
+   {
+    "rank": 10,
+    "code": "8035",
+    "name": "東京エレクトロン(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 8295.0
+   },
+   {
+    "rank": 11,
+    "code": "6857",
+    "name": "(株)アドバンテスト",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 27865.0
+   },
+   {
+    "rank": 12,
+    "code": "8306",
+    "name": "(株)三菱ＵＦＪフィナンシャル・グループ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 3219.0
+   },
+   {
+    "rank": 13,
+    "code": "3905",
+    "name": "データセクション(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 868.0
+   },
+   {
+    "rank": 14,
+    "code": "5721",
+    "name": "エスクリプトエナジー(株)",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 34.0
+   },
+   {
+    "rank": 15,
+    "code": "4588",
+    "name": "オンコリスバイオファーマ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 9950.0
+   },
+   {
+    "rank": 16,
+    "code": "5801",
+    "name": "古河電気工業(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 2146.5
+   },
+   {
+    "rank": 17,
+    "code": "7201",
+    "name": "日産自動車(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 236.4
+   },
+   {
+    "rank": 18,
+    "code": "4755",
+    "name": "楽天グループ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 548.3
+   },
+   {
+    "rank": 19,
+    "code": "4586",
+    "name": "(株)メドレックス",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 96.0
+   },
+   {
+    "rank": 20,
+    "code": "4498",
+    "name": "サイバートラスト(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 2390.0
+   },
+   {
+    "rank": 21,
+    "code": "4062",
+    "name": "イビデン(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 6211.0
+   },
+   {
+    "rank": 22,
+    "code": "673A",
+    "name": "ＮＯＴＡ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 1155.0
+   },
+   {
+    "rank": 23,
+    "code": "5253",
+    "name": "カバー(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 1245.0
+   },
+   {
+    "rank": 24,
+    "code": "4575",
+    "name": "(株)キャンバス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 566.0
+   },
+   {
+    "rank": 25,
+    "code": "6976",
+    "name": "太陽誘電(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 7874.0
+   },
+   {
+    "rank": 26,
+    "code": "9501",
+    "name": "東京電力ホールディングス(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 415.6
+   },
+   {
+    "rank": 27,
+    "code": "441A",
+    "name": "ＮＥ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 278.0
+   },
+   {
+    "rank": 28,
+    "code": "3103",
+    "name": "ユニチカ(株)",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 994.0
+   },
+   {
+    "rank": 29,
+    "code": "6525",
+    "name": "(株)ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 5219.0
+   },
+   {
+    "rank": 30,
+    "code": "6838",
+    "name": "(株)多摩川ホールディングス",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 1125.0
+   },
+   {
+    "rank": 31,
+    "code": "485A",
+    "name": "(株)パワーエックス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 1661.0
+   },
+   {
+    "rank": 32,
+    "code": "4883",
+    "name": "(株)モダリス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 40.0
+   },
+   {
+    "rank": 33,
+    "code": "4587",
+    "name": "ペプチドリーム(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 832.0
+   },
+   {
+    "rank": 34,
+    "code": "8411",
+    "name": "(株)みずほフィナンシャルグループ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 7792.0
+   },
+   {
+    "rank": 35,
+    "code": "7011",
+    "name": "三菱重工業(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 3077.0
+   },
+   {
+    "rank": 36,
+    "code": "247A",
+    "name": "Ａｉロボティクス(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 372.0
+   },
+   {
+    "rank": 37,
+    "code": "6993",
+    "name": "大黒屋ホールディングス(株)",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 58.0
+   },
+   {
+    "rank": 38,
+    "code": "3825",
+    "name": "(株)リミックスポイント",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 183.0
+   },
+   {
+    "rank": 39,
+    "code": "4395",
+    "name": "(株)アクリート",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 861.0
+   },
+   {
+    "rank": 40,
+    "code": "6981",
+    "name": "(株)村田製作所",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 5590.0
+   },
+   {
+    "rank": 41,
+    "code": "6613",
+    "name": "(株)ＱＤレーザ",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 1591.0
+   },
+   {
+    "rank": 42,
+    "code": "4593",
+    "name": "(株)ヘリオス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 228.0
+   },
+   {
+    "rank": 43,
+    "code": "8136",
+    "name": "(株)サンリオ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 1006.5
+   },
+   {
+    "rank": 44,
+    "code": "3656",
+    "name": "ＫＬａｂ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 117.0
+   },
+   {
+    "rank": 45,
+    "code": "1570",
+    "name": "(NEXT FUNDS)日経平均レバレッジ上場投信",
+    "market": "etf",
+    "mcap": null,
+    "chg": null,
+    "price": 56370.0
+   },
+   {
+    "rank": 46,
+    "code": "464A",
+    "name": "(株)ＱＰＳホールディングス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 1023.0
+   },
+   {
+    "rank": 47,
+    "code": "4260",
+    "name": "(株)ハイブリッドテクノロジーズ",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 310.0
+   },
+   {
+    "rank": 48,
+    "code": "4592",
+    "name": "サンバイオ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 784.0
+   },
+   {
+    "rank": 49,
+    "code": "6594",
+    "name": "ニデック(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 1775.0
+   },
+   {
+    "rank": 50,
+    "code": "7012",
+    "name": "川崎重工業(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 1833.5
+   },
+   {
+    "rank": 51,
+    "code": "4889",
+    "name": "(株)レナサイエンス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 802.0
+   },
+   {
+    "rank": 52,
+    "code": "186A",
+    "name": "(株)アストロスケールホールディングス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 882.0
+   },
+   {
+    "rank": 53,
+    "code": "8316",
+    "name": "(株)三井住友フィナンシャルグループ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 3077.0
+   },
+   {
+    "rank": 54,
+    "code": "4894",
+    "name": "クオリプス(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 5140.0
+   },
+   {
+    "rank": 55,
+    "code": "8267",
+    "name": "イオン(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 1116.5
+   },
+   {
+    "rank": 56,
+    "code": "281A",
+    "name": "インフォメティス(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 442.0
+   },
+   {
+    "rank": 57,
+    "code": "278A",
+    "name": "Ｔｅｒｒａ　Ｄｒｏｎｅ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 6200.0
+   },
+   {
+    "rank": 58,
+    "code": "6920",
+    "name": "レーザーテック(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 37770.0
+   },
+   {
+    "rank": 59,
+    "code": "6740",
+    "name": "(株)ジャパンディスプレイ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 27.0
+   },
+   {
+    "rank": 60,
+    "code": "9432",
+    "name": "ＮＴＴ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 175.5
+   },
+   {
+    "rank": 61,
+    "code": "1357",
+    "name": "(NEXT FUNDS) 日経ダブルインバース上場投信",
+    "market": "etf",
+    "mcap": null,
+    "chg": null,
+    "price": 3049.0
+   },
+   {
+    "rank": 62,
+    "code": "5032",
+    "name": "ＡＮＹＣＯＬＯＲ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 3295.0
+   },
+   {
+    "rank": 63,
+    "code": "338A",
+    "name": "(株)ＺｅｎｍｕＴｅｃｈ",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 4205.0
+   },
+   {
+    "rank": 64,
+    "code": "219A",
+    "name": "Ｈｅａｒｔｓｅｅｄ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 2490.0
+   },
+   {
+    "rank": 65,
+    "code": "593A",
+    "name": "(株)ティアフォー",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 1752.0
+   },
+   {
+    "rank": 66,
+    "code": "290A",
+    "name": "(株)Ｓｙｎｓｐｅｃｔｉｖｅ",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 722.0
+   },
+   {
+    "rank": 67,
+    "code": "6701",
+    "name": "ＮＥＣ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 5515.0
+   },
+   {
+    "rank": 68,
+    "code": "6081",
+    "name": "アライドアーキテクツ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 106.0
+   },
+   {
+    "rank": 69,
+    "code": "8766",
+    "name": "東京海上ホールディングス(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 598.8
+   },
+   {
+    "rank": 70,
+    "code": "4222",
+    "name": "児玉化学工業(株)",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 684.0
+   },
+   {
+    "rank": 71,
+    "code": "4572",
+    "name": "カルナバイオサイエンス(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 311.0
+   },
+   {
+    "rank": 72,
+    "code": "8729",
+    "name": "ソニーフィナンシャルグループ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 143.6
+   },
+   {
+    "rank": 73,
+    "code": "4565",
+    "name": "ネクセラファーマ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 2100.0
+   },
+   {
+    "rank": 74,
+    "code": "7203",
+    "name": "トヨタ自動車(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 3372.0
+   },
+   {
+    "rank": 75,
+    "code": "6522",
+    "name": "(株)アスタリスク",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 786.0
+   },
+   {
+    "rank": 76,
+    "code": "4888",
+    "name": "ステラファーマ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 432.0
+   },
+   {
+    "rank": 77,
+    "code": "2334",
+    "name": "(株)イオレ",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 452.0
+   },
+   {
+    "rank": 78,
+    "code": "6721",
+    "name": "ウインテスト(株)",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 109.0
+   },
+   {
+    "rank": 79,
+    "code": "2134",
+    "name": "北浜キャピタルパートナーズ(株)",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 11.0
+   },
+   {
+    "rank": 80,
+    "code": "2914",
+    "name": "ＪＴ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 6131.0
+   },
+   {
+    "rank": 81,
+    "code": "7776",
+    "name": "(株)セルシード",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 160.0
+   },
+   {
+    "rank": 82,
+    "code": "657A",
+    "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 506.0
+   },
+   {
+    "rank": 83,
+    "code": "4784",
+    "name": "ＧＭＯインターネット(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 330.0
+   },
+   {
+    "rank": 84,
+    "code": "6532",
+    "name": "(株)ベイカレント",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 15135.0
+   },
+   {
+    "rank": 85,
+    "code": "9235",
+    "name": "売れるネット広告社グループ(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 315.0
+   },
+   {
+    "rank": 86,
+    "code": "2459",
+    "name": "アウンコンサルティング(株)",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 117.0
+   },
+   {
+    "rank": 87,
+    "code": "4583",
+    "name": "(株)カイオム・バイオサイエンス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 55.0
+   },
+   {
+    "rank": 88,
+    "code": "5802",
+    "name": "住友電気工業(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 1537.0
+   },
+   {
+    "rank": 89,
+    "code": "6146",
+    "name": "(株)ディスコ",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 46070.0
+   },
+   {
+    "rank": 90,
+    "code": "7777",
+    "name": "(株)スリー・ディー・マトリックス",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 312.0
+   },
+   {
+    "rank": 91,
+    "code": "5838",
+    "name": "楽天銀行(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 3740.0
+   },
+   {
+    "rank": 92,
+    "code": "3911",
+    "name": "(株)Ａｉｍｉｎｇ",
+    "market": "standard",
+    "mcap": null,
+    "chg": null,
+    "price": 184.0
+   },
+   {
+    "rank": 93,
+    "code": "6387",
+    "name": "サムコ(株)",
+    "market": "prime",
+    "mcap": null,
+    "chg": null,
+    "price": 6540.0
+   },
+   {
+    "rank": 94,
+    "code": "4564",
+    "name": "オンコセラピー・サイエンス(株)",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 14.0
+   },
+   {
+    "rank": 95,
+    "code": "6574",
+    "name": "(株)コンヴァノ",
+    "market": "growth",
+    "mcap": null,
+    "chg": null,
+    "price": 725.0
+   },
+   {
+    "rank": 96,
+    "code": "1542",
+    "name": "純銀上場信託(現物国内保管型)",
+    "market": "etf",
+    "mcap": null,
+    "chg": null,
+    "price": 21580.0
    }
   ]
  }
